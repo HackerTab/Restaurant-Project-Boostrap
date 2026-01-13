@@ -1,0 +1,38 @@
+
+
+:root{
+  --primary: #c43d3d; /* warm restaurant accent */
+  --muted: #6c757d;
+}
+
+.hero-restaurant{
+  background-image: url('https://picsum.photos/seed/dish/1600/900');
+  background-size: cover;
+  background-position: center center;
+  height: 60vh;
+  min-height: 420px;
+  position: relative;
+  color: #fff;
+}
+.hero-restaurant .overlay{
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 6, 12, 0.35);
+}
+.hero-restaurant .container{ z-index: 2; }
+
+.btn-primary{
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover{ background-color: #b03333; border-color: #a62c2c }
+
+.card-img-top{ height: 200px; object-fit: cover }
+
+@media (max-width: 576px){
+  .hero-restaurant{ height: 50vh }
+  .card-img-top{ height: 160px }
+}
+
+footer a{ text-decoration: none }
+
